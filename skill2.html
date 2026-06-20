@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amisha Yadav | Skills</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+        }
+
+        header{
+            text-align:center;
+            padding:60px 20px;
+            background:linear-gradient(135deg,#0f172a,#1e293b);
+        }
+
+        header h1{
+            font-size:3rem;
+            color:#38bdf8;
+            margin-bottom:10px;
+        }
+
+        header p{
+            max-width:800px;
+            margin:auto;
+            color:#cbd5e1;
+            font-size:1.1rem;
+            line-height:1.8;
+        }
+
+        #skills{
+            padding:80px 10%;
+        }
+
+        .section-title{
+            text-align:center;
+            font-size:2.5rem;
+            color:#38bdf8;
+            margin-bottom:15px;
+        }
+
+        .subtitle{
+            text-align:center;
+            color:#cbd5e1;
+            margin-bottom:50px;
+            font-size:1rem;
+        }
+
+        .skills-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:25px;
+        }
+
+        .skill-card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:15px;
+            border:1px solid rgba(255,255,255,0.08);
+            transition:0.4s ease;
+        }
+
+        .skill-card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 0 25px rgba(56,189,248,0.35);
+        }
+
+        .skill-card h3{
+            color:#38bdf8;
+            margin-bottom:10px;
+        }
+
+        .level{
+            display:inline-block;
+            padding:6px 14px;
+            border-radius:20px;
+            font-size:13px;
+            font-weight:600;
+            margin-bottom:15px;
+        }
+
+        .advanced{
+            background:#22c55e;
+            color:white;
+        }
+
+        .intermediate{
+            background:#f59e0b;
+            color:white;
+        }
+
+        .soft{
+            background:#38bdf8;
+            color:white;
+        }
+
+        .skill-card p{
+            color:#d1d5db;
+            line-height:1.7;
+            font-size:0.95rem;
+        }
+
+        footer{
+            text-align:center;
+            padding:25px;
+            background:#1e293b;
+            color:#94a3b8;
+            margin-top:50px;
+        }
+
+        @media(max-width:768px){
+
+            header h1{
+                font-size:2.2rem;
+            }
+
+            .section-title{
+                font-size:2rem;
+            }
+
+            .skills-container{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Skills</h1>
+        <p>
+            My name is <strong>Amisha Yadav</strong>, a B.Tech student specializing in
+            Artificial Intelligence and Machine Learning. I am passionate about
+            technology, problem-solving, and continuous learning. Below are my
+            technical and soft skills that help me grow as a developer and future engineer.
+        </p>
+    </header>
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical & Soft Skills</h2>
+
+        <p class="subtitle">
+            A combination of technical knowledge and personal qualities that help me deliver effective solutions.
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML & CSS</h3>
+                <span class="level advanced">Intermediate</span>
+                <p>
+                    Skilled in creating responsive, modern, and visually appealing websites
+                    using HTML5, CSS3, Flexbox, Grid, animations, and responsive design principles.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java Programming</h3>
+                <span class="level advanced">Intermediate</span>
+                <p>
+                    Strong understanding of Object-Oriented Programming (OOP),
+                    Exception Handling, Collections Framework, and software development concepts.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <span class="level intermediate">Intermediate</span>
+                <p>
+                    Experience in Python programming, Flask development,
+                    automation, and working with various libraries for development projects.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <span class="level intermediate">Basic</span>
+                <p>
+                    Familiar with DOM manipulation, event handling, functions,
+                    ES6 concepts, and building interactive user interfaces.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Structures & Algorithms</h3>
+                <span class="level intermediate">Intermediate</span>
+                <p>
+                    Knowledge of Arrays, Linked Lists, Stacks, Queues, Trees,
+                    Searching, Sorting, and problem-solving techniques.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Machine Learning</h3>
+                <span class="level intermediate">Intermediate</span>
+                <p>
+                    Understanding of machine learning fundamentals, data preprocessing,
+                    model training, and AI-based application development.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Development</h3>
+                <span class="level advanced">Advanced</span>
+                <p>
+                    Capable of building complete websites and web applications
+                    using HTML, CSS, JavaScript, and Flask.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Quick Learner</h3>
+                <span class="level soft">Soft Skill</span>
+                <p>
+                    I adapt quickly to new technologies and concepts. I enjoy
+                    learning continuously and applying new knowledge to projects.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Responsible</h3>
+                <span class="level soft">Soft Skill</span>
+                <p>
+                    I take ownership of my work, complete tasks on time,
+                    and remain committed to achieving high-quality results.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Problem Solving</h3>
+                <span class="level soft">Soft Skill</span>
+                <p>
+                    I enjoy analyzing challenges, identifying solutions,
+                    and approaching problems with logical thinking.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Teamwork</h3>
+                <span class="level soft">Soft Skill</span>
+                <p>
+                    Comfortable collaborating with others, sharing ideas,
+                    and contributing effectively in team environments.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Consistency</h3>
+                <span class="level soft">Soft Skill</span>
+                <p>
+                    Able to done any work continously with full dedication,
+                    focus, and complete every task on time.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Time Management</h3>
+                <span class="level soft">Soft Skill</span>
+                <p>
+                    Efficient at prioritizing tasks, managing deadlines,
+                    and balancing academics with personal projects.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Amisha Yadav | CSE (AI & ML) Student</p>
+    </footer>
+
+</body>
+</html>

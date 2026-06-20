@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amisha Yadav | Contact Section</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+#contact{
+    padding:80px 10%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.contact-container{
+    width:100%;
+    max-width:1100px;
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+.contact-info{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-info h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin:15px 0;
+    line-height:1.7;
+}
+
+.contact-info strong{
+    color:#38bdf8;
+}
+
+.social-links{
+    margin-top:25px;
+}
+
+.social-links a{
+    display:inline-block;
+    margin-right:15px;
+    text-decoration:none;
+    color:white;
+    background:#38bdf8;
+    padding:10px 15px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    transform:translateY(-3px);
+}
+
+.contact-form{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-form h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:8px;
+    background:#334155;
+    color:white;
+    font-size:16px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+    color:#cbd5e1;
+}
+
+.btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    color:#0f172a;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+@media(max-width:768px){
+    .contact-container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section id="contact">
+    <div class="contact-container">
+
+        <!-- Contact Information -->
+        <div class="contact-info card">
+            <h2>Contact Me</h2>
+
+            <p>
+                I'm Amisha Yadav, a B.Tech CSE (AI & ML) student passionate
+                about Web Development, Java, Python, Artificial Intelligence,
+                and Machine Learning. I am always open to internships,
+                collaborations, and exciting project opportunities.
+            </p>
+
+            <p><strong>Name:</strong> Amisha Yadav</p>
+            <p><strong>Email:</strong> amishayadav2746@gmail.com</p>
+            <p><strong>Phone:</strong> +91 8545879189</p>
+            <p><strong>Location:</strong> Lucknow, Uttar Pradesh, India</p>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/amisha-yadav-20b7712b8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+                <a href="https://github.com/amishayadav2746-india">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form card">
+            <h2>Send Message</h2>
+
+            <form>
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <textarea rows="6" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
